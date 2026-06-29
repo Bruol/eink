@@ -10,6 +10,11 @@
             "includePath": [
                 "/Users/bruol/code/loveDisplay/include",
                 "/Users/bruol/code/loveDisplay/src",
+                "/Users/bruol/code/loveDisplay/.pio/libdeps/seeed-xiao-esp32-c5/GxEPD2/src",
+                "/Users/bruol/code/loveDisplay/.pio/libdeps/seeed-xiao-esp32-c5/Adafruit GFX Library",
+                "/Users/bruol/code/loveDisplay/.pio/libdeps/seeed-xiao-esp32-c5/Adafruit BusIO",
+                "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/SPI/src",
+                "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/Wire/src",
                 "/Users/bruol/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/newlib/platform_include",
                 "/Users/bruol/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/freertos/config/include",
                 "/Users/bruol/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/freertos/config/include/freertos",
@@ -358,7 +363,6 @@
                 "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/RainMaker/src",
                 "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/SD/src",
                 "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/SD_MMC/src",
-                "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/SPI/src",
                 "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/SPIFFS/src",
                 "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/SimpleBLE/src",
                 "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/TFLiteMicro/src",
@@ -368,7 +372,6 @@
                 "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/WebServer/src",
                 "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/WiFi/src",
                 "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/WiFiProv/src",
-                "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/Wire/src",
                 "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/Zigbee/src",
                 ""
             ],
@@ -377,6 +380,11 @@
                 "path": [
                     "/Users/bruol/code/loveDisplay/include",
                     "/Users/bruol/code/loveDisplay/src",
+                    "/Users/bruol/code/loveDisplay/.pio/libdeps/seeed-xiao-esp32-c5/GxEPD2/src",
+                    "/Users/bruol/code/loveDisplay/.pio/libdeps/seeed-xiao-esp32-c5/Adafruit GFX Library",
+                    "/Users/bruol/code/loveDisplay/.pio/libdeps/seeed-xiao-esp32-c5/Adafruit BusIO",
+                    "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/SPI/src",
+                    "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/Wire/src",
                     "/Users/bruol/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/newlib/platform_include",
                     "/Users/bruol/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/freertos/config/include",
                     "/Users/bruol/.platformio/packages/framework-arduinoespressif32-libs/esp32c5/include/freertos/config/include/freertos",
@@ -725,7 +733,6 @@
                     "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/RainMaker/src",
                     "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/SD/src",
                     "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/SD_MMC/src",
-                    "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/SPI/src",
                     "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/SPIFFS/src",
                     "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/SimpleBLE/src",
                     "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/TFLiteMicro/src",
@@ -735,7 +742,6 @@
                     "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/WebServer/src",
                     "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/WiFi/src",
                     "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/WiFiProv/src",
-                    "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/Wire/src",
                     "/Users/bruol/.platformio/packages/framework-arduinoespressif32/libraries/Zigbee/src",
                     ""
                 ]
@@ -743,7 +749,6 @@
             "defines": [
                 "PLATFORMIO=60119",
                 "ARDUINO_XIAO_ESP32C5",
-                "BOARD_HAS_PSRAM",
                 "ARDUINO_USB_MODE=1",
                 "ARDUINO_USB_CDC_ON_BOOT=1",
                 "ESP32_ARDUINO_LIB_BUILDER",
