@@ -46,6 +46,15 @@
 /**
  * GPIO config
 **/
+#if defined(ARDUINO_XIAO_ESP32C5)
+#define EPD_SCK_PIN     D8
+#define EPD_MOSI_PIN    D10
+#define EPD_CS_PIN      D7
+#define EPD_RST_PIN     D4
+#define EPD_DC_PIN      D5
+#define EPD_BUSY_PIN    D6
+#define EPD_PWR_PIN     D2
+#else
 #define EPD_SCK_PIN     13
 #define EPD_MOSI_PIN    14
 #define EPD_CS_PIN      15
@@ -53,6 +62,7 @@
 #define EPD_DC_PIN      27
 #define EPD_BUSY_PIN    25
 #define EPD_PWR_PIN     33
+#endif
 
 
 
